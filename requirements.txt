@@ -1,0 +1,11 @@
+openai-whisper 
+torch 
+torchaudio
+azure-storage-blob
+requests
+python-dotenv
+moviepy 
+pydub  # For audio/video processing
+
+# Optional: For better audio processing
+ffmpeg-python
