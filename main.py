@@ -28,7 +28,7 @@ app = FastAPI(
 )
 
 # Load configuration
-AZURE_CONNECTION_STRING = os.getenv("AZURE_CONNECTION_STRING","DefaultEndpointsProtocol=https;AccountName=lmsvideostore;AccountKey=s5Zuy6pPkxemGTv5Hp5xsZ/F6jFdLYfJ1LU5SCzNiypqYwxrzO1XOqAvpJw+yrppLd36GPYfVkPq+AStSF++ow==;EndpointSuffix=core.windows.net")
+AZURE_CONNECTION_STRING = os.getenv("AZURE_CONNECTION_STRING",)
 AZURE_OUTPUT_CONTAINER = os.getenv("AZURE_OUTPUT_CONTAINER", "course-output")
 
 # Store processing jobs (in production, use a database)
