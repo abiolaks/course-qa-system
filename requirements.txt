@@ -6,6 +6,22 @@ requests
 python-dotenv
 moviepy 
 pydub  # For audio/video processing
+uvicorn
+fastapi
+tqdm
+
+
 
 # Optional: For better audio processing
 ffmpeg-python
+
+
+# Configuration
+python-dotenv
+
+# Utilities
+pydantic
+python-multipart
+path
+pickle
+atexit

@@ -22,19 +22,22 @@ class QAGenerator:
         
         # Check Ollama
         if not self.check_ollama_running():
-            raise Exception("❌ Ollama not running! Start it with: ollama serve")
+            raise Exception(" Ollama not running! Start it with: ollama serve")
         
         # Simple prompt - clear instructions work best
         prompt = f"""
-        Create {num_questions} multiple-choice questions from this educational content:
+        Take the role of a professional instructor with 10yrs of experience and Create {num_questions} multiple-choice questions from this educational content:
         
         {transcript[:3000]}  # Limit to avoid overwhelming
         
         For each question:
         1. Write a clear question
-        2. Provide 4 options (A, B, C, D)
-        3. Mark the correct answer
+        2. Provide 4 options (A, B, C, D) , which will be one correct answers and 3 distrators
+        3. Give the correct answer
         4. Give a brief explanation
+        5. All incorrect options must be clearly wrong
+        6. No vague or generic wording
+        7. Very important - No duplicate options - 
         
         Format as JSON:
         {{
@@ -43,18 +46,19 @@ class QAGenerator:
                     "question": "What is...?",
                     "options": {{"A": "...", "B": "...", "C": "...", "D": "..."}},
                     "correct_answer": "A",
-                    "explanation": "Because..."
+                    "explanation": "..."
                 }}
             ]
         }}
         """
+        
         
         # Call Ollama
         print("🤖 Generating Q&A with Ollama...")
         response = requests.post(
             f"{self.ollama_url}/api/generate",
             json={
-                "model": "llama3",  # or mistral, llama2, etc.
+                "model": "qwen3:0.6b",  # or mistral, llama2, etc.
                 "prompt": prompt,
                 "stream": False
             }
@@ -72,11 +76,11 @@ class QAGenerator:
                 json_str = response_text[start:end]
                 qa_data = json.loads(json_str)
                 
-                print(f"✅ Generated {len(qa_data.get('questions', []))} questions")
+                print(f" Generated {len(qa_data.get('questions', []))} questions")
                 return qa_data
                 
             except json.JSONDecodeError:
-                print("⚠️ Could not parse JSON, returning raw response")
+                print(" Could not parse JSON, returning raw response")
                 return {"raw_response": response_text}
         else:
             raise Exception(f"Ollama error: {response.status_code}")
@@ -87,7 +91,7 @@ if __name__ == "__main__":
     
     # Check Ollama
     if generator.check_ollama_running():
-        print("✅ Ollama is running!")
+        print(" Ollama is running!")
         
         # Test with a small transcript
         test_transcript = """
@@ -96,8 +100,8 @@ if __name__ == "__main__":
         There are three main types: supervised, unsupervised, and reinforcement learning.
         """
         
-        # qa = generator.generate_qa(test_transcript, 2)
-        # print(f"Sample question: {qa}")
+        qa = generator.generate_qa(test_transcript, 2)
+        print(f"Sample question: {qa}")
     else:
-        print("❌ Ollama not detected. Install from: https://ollama.ai")
+        print(" Ollama not detected. Install from: https://ollama.ai")
         print("Then run: ollama pull llama3")

@@ -3,7 +3,7 @@
 Extract audio from video files
 """
 import os
-from moviepy.editor import VideoFileClip
+from moviepy import VideoFileClip
 
 class AudioExtractor:
     def extract_audio(self, video_path: str) -> str:
@@ -20,7 +20,7 @@ class AudioExtractor:
         # Extract audio
         print(f"📼 Extracting audio from {video_path}...")
         video = VideoFileClip(video_path)
-        video.audio.write_audiofile(audio_path, verbose=False, logger=None)
+        video.audio.write_audiofile(audio_path)
         video.close()
         
         print(f"✅ Audio saved to: {audio_path}")

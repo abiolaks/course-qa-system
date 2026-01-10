@@ -36,7 +36,9 @@ class AzureDownloader:
 # Test it immediately
 if __name__ == "__main__":
     # Quick test - replace with your Azure credentials
-    connection_string = os.getenv("AZURE_STORAGE_CONNECTION_STRING")
+    #connection_string = os.getenv("AZURE_STORAGE_CONNECTION_STRING")
+    connection_string = "DefaultEndpointsProtocol=https;AccountName=lmsvideostore;AccountKey=s5Zuy6pPkxemGTv5Hp5xsZ/F6jFdLYfJ1LU5SCzNiypqYwxrzO1XOqAvpJw+yrppLd36GPYfVkPq+AStSF++ow==;EndpointSuffix=core.windows.net"
+
     downloader = AzureDownloader(connection_string)
     
     # List what's in your container to verify

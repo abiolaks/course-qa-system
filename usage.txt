@@ -1,0 +1,32 @@
+# Process from container/filename
+curl -X POST "http://localhost:8000/process" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "container": "videos",
+    "filename": "course.mp4",
+    "num_questions": 5
+  }'
+or
+
+# Process from blob URL
+curl -X POST "http://localhost:8000/process/from-url" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "blob_url": "https://account.blob.core.windows.net/container/file.mp4",
+    "num_questions": 10
+  }'
+
+  create a .env file 
+  setup the azure connection string
+  AZURE_CONNECTION_STRING="your_azure_connection_string"
+
+  install the requirements.txt
+  install ollama
+  pull in qwen3:0.6b - ollama pull qwen3:0.6b
+
+  curl -X POST "http://localhost:8000/process/from-url" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "blob_url": "https://account.blob.core.windows.net/container/file.mp4",
+    "num_questions": 10
+  }'

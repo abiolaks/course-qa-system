@@ -1,0 +1,37 @@
+{
+  "questions": [
+    {
+      "question": "What is a large language model?",
+      "options": {
+        "A": "A large language model is an instance of something else called a foundation model.",
+        "B": "A large language model is a type of machine learning model.",
+        "C": "A large language model is a foundation model trained on unlabeled data.",
+        "D": "A large language model is a model trained on text data."
+      },
+      "correct_answer": "A",
+      "explanation": "A large language model is an instance of a foundation model trained on large amounts of unlabeled and self-supervised data. Foundation models learn patterns in text and adapt to generate generalizable outputs."
+    },
+    {
+      "question": "How do large language models work?",
+      "options": {
+        "A": "LLMs use a random guess to generate the next word in a sentence.",
+        "B": "LLMs use a neural network with a transformer architecture.",
+        "C": "LLMs use a parameterized model that learns from large data sets.",
+        "D": "LLMs use a generative approach that mimics human language."
+      },
+      "correct_answer": "B",
+      "explanation": "LLMs use a transformer architecture to understand context and sentence structure, allowing them to generate coherent text by considering the relationship between words."
+    },
+    {
+      "question": "What are the business applications of LLMs?",
+      "options": {
+        "A": "Text processing and content generation.",
+        "B": "Text generation and natural language understanding.",
+        "C": "Text generation and code optimization.",
+        "D": "Text generation and data analytics."
+      },
+      "correct_answer": "B",
+      "explanation": "LLMs are widely used for text processing, content generation, and natural language understanding tasks."
+    }
+  ]
+}

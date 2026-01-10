@@ -1,0 +1,59 @@
+{
+  "questions": [
+    {
+      "question": "What is a large language model?",
+      "options": {
+        "A": "A large language model is an instance of something else called a foundation model.",
+        "B": "A large language model is a foundation model trained on large amounts of unlabeled data.",
+        "C": "A large language model is a foundation model trained on large amounts of labeled data.",
+        "D": "A large language model is a foundation model applied to text and text-like things."
+      },
+      "correct_answer": "B",
+      "explanation": "A large language model is an instance of a foundation model trained on large amounts of unlabeled and self-supervised data."
+    },
+    {
+      "question": "How do large language models work?",
+      "options": {
+        "A": "Large language models are trained on large data sets of text, such as books, articles, and conversations.",
+        "B": "Large language models are trained on large data sets of text, such as books, articles, and conversations.",
+        "C": "Large language models are trained on large data sets of text, such as books, articles, and conversations.",
+        "D": "Large language models are trained on large data sets of text, such as books, articles, and conversations."
+      },
+      "correct_answer": "A",
+      "explanation": "Large language models are trained on large data sets of text, such as books, articles, and conversations."
+    },
+    {
+      "question": "What are the business applications of LLMs?",
+      "options": {
+        "A": "Text generation, code, chatbots, and content creation.",
+        "B": "Text generation, code, and content creation.",
+        "C": "Text generation, code, and content creation.",
+        "D": "Text generation, code, and content creation."
+      },
+      "correct_answer": "A",
+      "explanation": "Text generation, code, chatbots, and content creation are business applications of LLMs."
+    },
+    {
+      "question": "How much data does a large language model use?",
+      "options": {
+        "A": "A large language model uses 175 billion ML parameters.",
+        "B": "A large language model uses 45 terabytes of data.",
+        "C": "A large language model uses 175 billion parameters.",
+        "D": "A large language model uses 175 billion parameters."
+      },
+      "correct_answer": "B",
+      "explanation": "A large language model uses 45 terabytes of data."
+    },
+    {
+      "question": "What is the architecture of GPT?",
+      "options": {
+        "A": "A large language model is a foundation model.",
+        "B": "A large language model is a transformer.",
+        "C": "A large language model is a neural network.",
+        "D": "A large language model is a foundation model."
+      },
+      "correct_answer": "B",
+      "explanation": "GPT is a transformer architecture."
+    }
+  ]
+}
