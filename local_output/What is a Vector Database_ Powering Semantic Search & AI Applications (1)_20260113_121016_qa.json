@@ -1,0 +1,59 @@
+{
+  "questions": [
+    {
+      "question": "What is a vector database?",
+      "options": {
+        "A": "A system that stores unstructured data as mathematical vectors.",
+        "B": "A traditional relational database that stores image binary data.",
+        "C": "A database that represents unstructured data as arrays of numbers.",
+        "D": "A system that transforms unstructured data into structured data."
+      },
+      "correct_answer": "A",
+      "explanation": "A vector database stores unstructured data as mathematical vectors, capturing semantic essence through arrays of learned features."
+    },
+    {
+      "question": "What does vector embedding look like?",
+      "options": {
+        "A": "Arrays of numbers where each position represents a learned feature.",
+        "B": "Structured data with specific fields like file format and date.",
+        "C": "Mathematical operations for similarity searches.",
+        "D": "All of the above."
+      },
+      "correct_answer": "A",
+      "explanation": "Vectors are arrays of numbers that represent semantic essence, with each position capturing learned features."
+    },
+    {
+      "question": "How do vector databases store unstructured data?",
+      "options": {
+        "A": "Only image files and text files.",
+        "B": "Only audio files and text files.",
+        "C": "All of the above.",
+        "D": "Only image files."
+      },
+      "correct_answer": "C",
+      "explanation": "Vector databases store unstructured data (images, text, audio) as mathematical vectors."
+    },
+    {
+      "question": "What is the semantic gap?",
+      "options": {
+        "A": "The disconnect between how computer store data and how humans understand it.",
+        "B": "The ability to perform mathematical operations for similarity searches.",
+        "C": "The difference between structured and unstructured data.",
+        "D": "The semantic context for unstructured data."
+      },
+      "correct_answer": "A",
+      "explanation": "The semantic gap refers to the gap between structured data and human semantic understanding."
+    },
+    {
+      "question": "How do vector databases perform similarity searches?",
+      "options": {
+        "A": "By using mathematical operations to find similar vectors.",
+        "B": "By using search algorithms for similarity.",
+        "C": "By transforming unstructured data into structured data.",
+        "D": "By combining image and text data."
+      },
+      "correct_answer": "A",
+      "explanation": "Vector databases use mathematical operations to find semantically similar content."
+    }
+  ]
+}

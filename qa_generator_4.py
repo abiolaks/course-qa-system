@@ -54,7 +54,7 @@ class QAGenerator:
         
         
         # Call Ollama
-        print("🤖 Generating Q&A with Ollama...")
+        print(" Generating Q&A with Ollama...")
         response = requests.post(
             f"{self.ollama_url}/api/generate",
             json={

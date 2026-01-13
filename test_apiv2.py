@@ -10,7 +10,7 @@ def test_process_with_azure():
     print(" Testing process with Azure storage")
     
     payload = {
-        "blob_url": "https://lmsvideostore.blob.core.windows.net/course/sample1.mp4",
+        "blob_url": "https://coursevideostore.blob.core.windows.net/course/What is a Vector Database_ Powering Semantic Search & AI Applications (1).mp4",
         "num_questions": 5,
         "save_to_azure": True,
         "output_dir": "local_output"
@@ -28,7 +28,7 @@ def test_process_with_azure():
             print(f"   Save to Azure: {data['save_to_azure']}")
             
             # Poll for completion
-            print("⏳ Waiting for job to complete...")
+            print(" Waiting for job to complete...")
             for _ in range(30):  # Wait up to 5 minutes
                 time.sleep(10)
                 
