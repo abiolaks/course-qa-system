@@ -78,11 +78,11 @@ class CourseQAOrchestrator:
         local_file = self.downloader.download_to_temp(container, filename)
         
         # Step 2: Extract audio
-        print("🎵 Extracting audio...")
+        print(" Extracting audio...")
         audio_file = self.extractor.extract_audio(local_file)
         
         # Step 3: Transcribe
-        print("🗣️  Transcribing...")
+        print("  Transcribing...")
         transcript = self.transcriber.transcribe(audio_file)
         
         # Step 4: Generate Q&A
@@ -90,11 +90,11 @@ class CourseQAOrchestrator:
         qa_results = self.qa_generator.generate_qa(transcript, num_questions)
         
         # Step 5: Save results
-        print("💾 Saving results...")
+        print(" Saving results...")
         output_files = self._save_results(filename, transcript, qa_results, output_dir, save_to_azure)
         
         # Step 6: Cleanup
-        print("🧹 Cleaning up...")
+        print(" Cleaning up...")
         self._cleanup_files([local_file, audio_file])
         
         print(" Processing complete!")
@@ -162,7 +162,7 @@ class CourseQAOrchestrator:
                 )
                 azure_urls["qa"] = qa_url
                 
-                print(f"📤 Uploaded to Azure container: {self.output_container}")
+                print(f" Uploaded to Azure container: {self.output_container}")
                 
             except Exception as e:
                 print(f"  Azure upload failed: {e}")

@@ -11,19 +11,19 @@ class AudioExtractor:
         
         # Check if it's already audio
         if video_path.lower().endswith(('.mp3', '.wav', '.m4a')):
-            print(f"✅ File is already audio: {video_path}")
+            print(f" File is already audio: {video_path}")
             return video_path
         
         # Create output filename
         audio_path = video_path.rsplit('.', 1)[0] + '.mp3'
         
         # Extract audio
-        print(f"📼 Extracting audio from {video_path}...")
+        print(f" Extracting audio from {video_path}...")
         video = VideoFileClip(video_path)
         video.audio.write_audiofile(audio_path)
         video.close()
         
-        print(f"✅ Audio saved to: {audio_path}")
+        print(f" Audio saved to: {audio_path}")
         return audio_path
 
 # Test with a sample video
